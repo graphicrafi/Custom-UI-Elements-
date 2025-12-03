@@ -1,0 +1,53 @@
+/* From Uiverse.io by rafi_3422 */ 
+.animated-gradient-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0; /* remove gap initially */
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(45deg, #fe8e19, #fa492a);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.animated-gradient-button .button-text {
+  display: inline-block;
+  transition: all 0.4s ease;
+}
+
+.animated-gradient-button .icon {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-20px);
+  margin-left: 0;
+  transition: all 0.4s ease;
+}
+
+.animated-gradient-button:hover {
+  background: linear-gradient(45deg, #fa492a, #fe8e19);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.animated-gradient-button:hover .icon {
+  opacity: 1;
+  transform: translateX(0);
+  margin-left: 10px; /* space between text and icon */
+}
+
+.animated-gradient-button:hover .button-text {
+  transform: translateX(-5px); /* text moves slightly left */
+}
+
+.animated-gradient-button svg {
+  width: 20px;
+  height: 20px;
+  stroke: #fff;
+}
